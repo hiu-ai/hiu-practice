@@ -1,0 +1,31 @@
+.banner {
+	background: url("hoatdong1.png") no-repeat center center;
+	background-size: cover;
+	width: 100%;
+	padding-top: 12rem;
+	padding-bottom: 12rem;
+	text-align: center !important;
+	color: white !important;
+}
+.introduction{
+    font-size: 120%;
+    margin: 10px;
+}
+.introduction_head{
+    color: orange;
+    padding: 5px;
+    margin: 0;
+    display: flex;
+}
+.icon{font-size: 40px;}
+.header{
+    margin: auto 10px;
+}
+.img{
+    margin-right: 5px;
+    font-size: 50%;
+    display: flex;
+}
+.florentino{
+    padding: 0 10%;
+}
